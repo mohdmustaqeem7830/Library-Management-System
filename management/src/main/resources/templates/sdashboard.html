@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Indian Library Management System — Super Admin</title>
+
+    <!-- Bootstrap CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/css/style.css"  rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP HEADER -->
+<header class="top-header d-flex align-items-center justify-content-between flex-wrap">
+    <div class="d-flex align-items-center gap-3">
+        <div class="brand">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg" alt="India flag">
+            <div>
+                <div class="title">INDIAN LIBRARY MANAGEMENT SYSTEM</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex align-items-center gap-2">
+        <button class="btn btn-sm btn-light mobile-toggle" id="openDrawerBtn"><i class="bi bi-list"></i></button>
+
+        <div class="user-area d-flex align-items-center gap-2">
+            <div class="me-2 small-muted text-end pe-2">
+                <div style="font-weight:700">Super Admin</div>
+            </div>
+
+            <div class="dropdown">
+                <button class="btn btn-outline-dark btn-sm dropdown-toggle user-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-person-circle" style="font-size:20px"></i>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i> Profile</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-box-arrow-right"></i> Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- MODULE BAR -->
+<nav class="module-bar d-flex align-items-center">
+    <!-- modules will be injected by JS for easy active toggling -->
+    <div id="modulesContainer" class="d-flex align-items-center py-1 px-2"></div>
+</nav>
+
+<!-- APP BODY -->
+<div class="container-fluid">
+    <div class="row app-row">
+        <!-- SIDEBAR (desktop) -->
+        <aside class="col-lg-2 sidebar d-none d-lg-block">
+            <div class="section-title">Navigation</div>
+            <div id="sidebarLinks" class="nav-side"></div>
+
+        </aside>
+
+        <!-- MOBILE DRAWER (overlay) -->
+        <div id="mobileDrawer" class="mobile-drawer d-lg-none">
+            <div class="drawer-panel">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div style="font-weight:700">Menu</div>
+                    <button class="btn btn-sm btn-light" id="closeDrawerBtn"><i class="bi bi-x"></i></button>
+                </div>
+                <div id="mobileSidebarLinks" class="nav-side"></div>
+                <div class="footer-note small-muted">Tap outside to close</div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <main class="col-lg-10  content-wrap">
+            <div id="pageContent">
+                <!-- content will be rendered by JS based on selected module/submodule -->
+            </div>
+        </main>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/javascript.js" defer></script>
+</body>
+</html>
