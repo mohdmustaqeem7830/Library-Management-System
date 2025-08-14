@@ -8,6 +8,6 @@ public class SDashboardController {
 
     @GetMapping({"/sdashboard", "/"})
     public String shome() {
-        return "sdashboard";
+        return "superadmin/sdashboard";
     }
 }

@@ -89,18 +89,31 @@
      ***********************/
     const pageContent = document.getElementById('pageContent');
 
-    function selectSubmodule(moduleName, submodule){
-      // update active link style (desktop)
-      Array.from(sidebarLinks.children).forEach(a => a.classList.remove('active'));
-      Array.from(mobileSidebarLinks.children).forEach(a => a.classList.remove('active'));
-      [...sidebarLinks.children].find(a => a.textContent.trim() === submodule.label)?.classList.add('active');
-      [...mobileSidebarLinks.children].find(a => a.textContent.trim() === submodule.label)?.classList.add('active');
+   function selectSubmodule(moduleName, submodule) {
+     // Update active link style
+     Array.from(sidebarLinks.children).forEach(a => a.classList.remove('active'));
+     Array.from(mobileSidebarLinks.children).forEach(a => a.classList.remove('active'));
+     [...sidebarLinks.children].find(a => a.textContent.trim() === submodule.label)?.classList.add('active');
+     [...mobileSidebarLinks.children].find(a => a.textContent.trim() === submodule.label)?.classList.add('active');
 
-      // Build content for demonstration — replace with dynamic AJAX calls later
-      pageContent.innerHTML = buildContent(moduleName, submodule);
-      // close mobile drawer if open
-      closeMobileDrawer();
-    }
+     // URL encode karna zaroori h kyunki moduleName me space ho sakta h
+     const url = `/loadContent?module=${encodeURIComponent(moduleName)}&submodule=${encodeURIComponent(submodule.id)}`;
+
+     fetch(url)
+       .then(response => {
+         if (!response.ok) throw new Error("Network response was not ok");
+         return response.text();
+       })
+       .then(html => {
+         pageContent.innerHTML = html;
+       })
+       .catch(err => {
+         pageContent.innerHTML = `<div class="alert alert-danger">Error loading content</div>`;
+         console.error(err);
+       });
+
+     closeMobileDrawer();
+   }
 
     function buildContent(moduleName, submodule){
       // Example content per module/submodule
