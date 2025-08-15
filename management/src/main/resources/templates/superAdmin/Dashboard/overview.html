@@ -1,4 +1,90 @@
 <div th:fragment="content" xmlns:th="http://www.w3.org/1999/xhtml">
     <h1>Dashboard Overview</h1>
-    <p>Some dashboard data...</p>
+    <div class="page-head">
+        <div>
+            <h4 class="mb-1">System Overview</h4>
+            <div class="small-muted">A bird's eye view of your entire SaaS</div>
+        </div>
+        <div class="quick-actions">
+            <button class="btn btn-outline-primary btn-sm"><i class="bi bi-plus-lg"></i> Add Library</button>
+            <button class="btn btn-success btn-sm"><i class="bi bi-download"></i> Export</button>
+        </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+        <div class="col-sm-6 col-lg-3">
+            <div class="card-3d p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="small-muted">Total Libraries</div>
+                        <div style="font-size:20px;font-weight:800">120</div>
+                    </div>
+                    <div class="badge-3d" style="background:linear-gradient(145deg, var(--india-orange), #ffefdc); color:#8a4200">L</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+            <div class="card-3d p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="small-muted">Total Students</div>
+                        <div style="font-size:20px;font-weight:800">15,000</div>
+                    </div>
+                    <div class="badge-3d" style="background:linear-gradient(145deg, var(--india-green), #e6ffe6); color:#0b6d00">S</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+            <div class="card-3d p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="small-muted">Pending Payments</div>
+                        <div style="font-size:20px;font-weight:800">₹ 50,000</div>
+                    </div>
+                    <div class="badge-3d" style="background:linear-gradient(145deg,#fff3e6,#fff); color:#d35400">P</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+            <div class="card-3d p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="small-muted">Active Subscriptions</div>
+                        <div style="font-size:20px;font-weight:800">98</div>
+                    </div>
+                    <div class="badge-3d" style="background:linear-gradient(145deg,#eef9ff,#fff); color:#0b5bb8">A</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-lg-8">
+            <div class="card-3d p-3">
+                <h6>Revenue (Last 6 months)</h6>
+                <div class="small-muted mb-2">Sample chart area — integrate Chart.js / ApexCharts for real graphs</div>
+                <div style="height:220px; border-radius:8px; background:linear-gradient(180deg,#fff,#f6f9ff); display:flex; align-items:center; justify-content:center; color:var(--muted)">
+                    Chart Placeholder
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card-3d p-3 mb-3">
+                <h6>Recent Activities</h6>
+                <ul class="list-unstyled small-muted mb-0">
+                    <li>• City Library subscribed (2 days ago)</li>
+                    <li>• Payment pending: Study Point (1 day)</li>
+                    <li>• 20 new students registered</li>
+                </ul>
+            </div>
+
+            <div class="card-3d p-3">
+                <h6>Quick Links</h6>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-secondary btn-sm">View All Libraries</button>
+                    <button class="btn btn-outline-secondary btn-sm">Pending Approvals</button>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
