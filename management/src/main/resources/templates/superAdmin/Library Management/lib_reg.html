@@ -1,0 +1,102 @@
+<div th:fragment="content" xmlns:th="http://www.w3.org/1999/xhtml">
+    <div class="page-head">
+        <div>
+            <h4 class="mb-1">Library Registration</h4>
+            <div class="small-muted">Register a new library into the system</div>
+        </div>
+        <div class="quick-actions">
+            <button class="btn btn-success btn-sm"><i class="bi bi-check-circle"></i> Save</button>
+            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Back</button>
+        </div>
+    </div>
+
+    <div class="card-3d p-4">
+        <form class="row g-3"  th:action="@{/library/save}"   method="post">
+            <!-- Library Name -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Library Name</label>
+                <input type="text" class="form-control" placeholder="Enter library name" required>
+            </div>
+
+            <!-- Owner Name -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Owner Name</label>
+                <input type="text" class="form-control" placeholder="Enter owner name" required>
+            </div>
+
+            <!-- Contact Number -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Contact Number</label>
+                <input type="tel" class="form-control" placeholder="e.g. 9876543210" required>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Email</label>
+                <input type="email" class="form-control" placeholder="Enter email address" required>
+            </div>
+
+            <!-- Address -->
+            <div class="col-12">
+                <label class="form-label fw-semibold">Address</label>
+                <textarea class="form-control" rows="2" placeholder="Enter complete address" required></textarea>
+            </div>
+
+            <!-- City -->
+            <div class="col-md-4">
+                <label class="form-label fw-semibold">City</label>
+                <input type="text" class="form-control" placeholder="Enter city" required>
+            </div>
+
+            <!-- State -->
+            <div class="col-md-4">
+                <label class="form-label fw-semibold">State</label>
+                <input type="text" class="form-control" placeholder="Enter state" required>
+            </div>
+
+            <!-- Pincode -->
+            <div class="col-md-4">
+                <label class="form-label fw-semibold">Pincode</label>
+                <input type="text" class="form-control" placeholder="Enter pincode" required>
+            </div>
+
+            <!-- Registration Date -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Registration Date</label>
+                <input type="date" class="form-control" required>
+            </div>
+
+            <!-- Subscription Plan -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Subscription Plan</label>
+                <select class="form-select" required>
+                    <option value="">Select Plan</option>
+                    <option>Monthly</option>
+                    <option>Quarterly</option>
+                    <option>Yearly</option>
+                </select>
+            </div>
+
+            <!-- Upload Logo -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Library Logo</label>
+                <input type="file" class="form-control">
+            </div>
+
+            <!-- Status -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">Status</label>
+                <select class="form-select">
+                    <option>Active</option>
+                    <option>Inactive</option>
+                </select>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="col-12 text-end mt-3">
+                <button type="submit" class="btn btn-success"><i class="bi bi-save"></i> Save Library</button>
+                <button type="reset" class="btn btn-outline-secondary"><i class="bi bi-arrow-clockwise"></i> Reset</button>
+            </div>
+        </form>
+    </div>
+</div>

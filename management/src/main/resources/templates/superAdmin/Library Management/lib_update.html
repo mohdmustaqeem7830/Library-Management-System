@@ -1,0 +1,112 @@
+<div th:fragment="content">
+  <div class="page-head">
+    <div>
+      <h4 class="mb-1">Library Updation</h4>
+      <div class="small-muted">Update or modify existing library details</div>
+    </div>
+    <div class="quick-actions">
+      <button class="btn btn-warning btn-sm"><i class="bi bi-arrow-repeat"></i> Update</button>
+      <button class="btn btn-danger btn-sm"><i class="bi bi-trash"></i> Delete</button>
+      <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Back</button>
+    </div>
+  </div>
+
+  <div class="card-3d p-4">
+    <!-- Search / Select Library -->
+    <div class="mb-4">
+      <label class="form-label fw-semibold">Select Library to Update</label>
+      <div class="input-group">
+        <input type="text" class="form-control" placeholder="Search library by name or ID">
+        <button class="btn btn-primary"><i class="bi bi-search"></i> Search</button>
+      </div>
+    </div>
+
+    <form class="row g-3">
+      <!-- Library Name -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Library Name</label>
+        <input type="text" class="form-control" value="City Central Library">
+      </div>
+
+      <!-- Owner Name -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Owner Name</label>
+        <input type="text" class="form-control" value="Rahul Sharma">
+      </div>
+
+      <!-- Contact Number -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Contact Number</label>
+        <input type="tel" class="form-control" value="9876543210">
+      </div>
+
+      <!-- Email -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Email</label>
+        <input type="email" class="form-control" value="citylib@gmail.com">
+      </div>
+
+      <!-- Address -->
+      <div class="col-12">
+        <label class="form-label fw-semibold">Address</label>
+        <textarea class="form-control" rows="2">123 Main Road, Near Metro Station</textarea>
+      </div>
+
+      <!-- City -->
+      <div class="col-md-4">
+        <label class="form-label fw-semibold">City</label>
+        <input type="text" class="form-control" value="Delhi">
+      </div>
+
+      <!-- State -->
+      <div class="col-md-4">
+        <label class="form-label fw-semibold">State</label>
+        <input type="text" class="form-control" value="Delhi">
+      </div>
+
+      <!-- Pincode -->
+      <div class="col-md-4">
+        <label class="form-label fw-semibold">Pincode</label>
+        <input type="text" class="form-control" value="110001">
+      </div>
+
+      <!-- Registration Date -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Registration Date</label>
+        <input type="date" class="form-control" value="2024-05-12">
+      </div>
+
+      <!-- Subscription Plan -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Subscription Plan</label>
+        <select class="form-select">
+          <option>Monthly</option>
+          <option selected>Yearly</option>
+        </select>
+      </div>
+
+      <!-- Upload Logo -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Library Logo</label>
+        <input type="file" class="form-control">
+        <div class="mt-2 small-muted">Current: <img src="https://via.placeholder.com/40" class="rounded" alt="Logo"></div>
+      </div>
+
+      <!-- Status -->
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Status</label>
+        <select class="form-select">
+          <option selected>Active</option>
+          <option>Inactive</option>
+        </select>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="col-12 text-end mt-3">
+        <button type="submit" class="btn btn-warning"><i class="bi bi-arrow-repeat"></i> Update Library</button>
+        <button type="button" class="btn btn-danger"><i class="bi bi-trash"></i> Delete Library</button>
+        <button type="reset" class="btn btn-outline-secondary"><i class="bi bi-arrow-clockwise"></i> Reset</button>
+      </div>
+    </form>
+  </div>
+</div>
